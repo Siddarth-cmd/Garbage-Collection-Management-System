@@ -329,3 +329,9 @@ All seeded passwords are securely hashed with `bcrypt` before insertion.
    - Run the included **Validation Error** requests to verify `400 Bad Request` responses from `express-validator`.
 
 The collection stores generated tokens and MongoDB document IDs in the active Postman environment, so select the imported **E-Waste Connect Local Environment** before running the workflow.
+
+## Project Maintenance
+
+- Maintainer: Siddarth N
+- GitHub: Siddarth-cmd
+- Local deployment: React, Express and MongoDB
